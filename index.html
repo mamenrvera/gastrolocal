@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <title>GastroLocal — Restaurante gastronómico</title>
+  <meta name="description" content="GastroLocal, restaurante gastronómico moderno. Cocina de producto, experiencia y cercanía." />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;600;700&family=Roboto+Condensed:wght@400;600;700&family=Roboto:wght@400;500;700&family=PT+Sans:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet" />
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__left">
+        <span class="top-bar__item"><i class="fa-solid fa-phone"></i> +34 000 000 000 <small style="color:#aaa">(pendiente)</small></span>
+        <span class="top-bar__item"><i class="fa-regular fa-clock"></i> Mar–Dom: 13:00–16:00 · Mié–Sáb: 20:30–23:00</span>
+      </div>
+      <div class="top-bar__social">
+        <a href="#" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#hero" class="brand">
+        <span class="brand__logo">GastroLocal</span>
+        <span class="brand__tag">Tu nuevo restaurante</span>
+      </a>
+      <nav class="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#gastronomia">Gastronomía</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <span class="header-phone">+34 000 000 000</span>
+        <a href="#reservas" class="btn btn--lg">Reservar mesa</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Floating header -->
+  <div class="floating-header" id="floatingHeader">
+    <div class="floating-header__inner">
+      <a href="#hero" class="brand"><span class="brand__logo">GastroLocal</span></a>
+      <nav class="main-nav" aria-label="Principal flotante">
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#gastronomia">Gastronomía</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <a href="#reservas" class="btn">Reservar mesa</a>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-label="Menú móvil">
+    <button id="mobileClose" style="position:absolute;top:15px;right:20px;background:none;border:0;font-size:24px;cursor:pointer;color:#222;">&times;</button>
+    <a href="#hero" class="brand">
+      <span class="brand__logo" style="font-size:32px;">GastroLocal</span>
+      <span class="brand__tag">Tu nuevo restaurante</span>
+    </a>
+    <ul style="margin-top:20px;">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#gastronomia">Gastronomía</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="#reservas" class="btn btn--lg">Reservar mesa</a>
+  </aside>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow reveal">Restaurante gastronómico · GastroLocal</div>
+      <h1 class="hero__title reveal">Tu nueva mesa</h1>
+      <p class="hero__subtitle reveal">Una cocina de producto, cercana y elaborada, en un espacio luminoso y confortable. MUY CERCA DE TI.</p>
+      <div class="hero__buttons reveal">
+        <a href="#gastronomia" class="btn btn--lg">Descubrir la carta</a>
+        <a href="#reservas" class="btn btn--lg btn--ghost">Reservar mesa</a>
+      </div>
+      <div class="hero__landmarks reveal">
+        <span>Centro de la ciudad</span>
+        <span>Zona de negocios</span>
+        <span>Parque urbano</span>
+        <span>Zona verde</span>
+      </div>
+      <div class="hero__scroll reveal" aria-hidden="true">
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE NOSOTROS ========== -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-grid__text">
+          <span class="eyebrow">Sobre nosotros</span>
+          <h2>Casa de comidas con personalidad</h2>
+          <p>GastroLocal nace con la idea de brindar un espacio luminoso y confortable en el que puedas disfrutar de una gastronomía elaborada, con claro protagonismo del producto fresco y de temporada.</p>
+          <p>Queremos ofrecerte la esencia de una cocina cercana, con técnica y cuidado, en un ambiente distendido en el que te sientas como en casa.</p>
+          <div class="about-stats">
+            <div class="about-stats__item"><strong>100%</strong><span>Producto fresco</span></div>
+            <div class="about-stats__item"><strong>0 km</strong><span>Proveedores locales</span></div>
+            <div class="about-stats__item"><strong>★</strong><span>Experiencia cuidada</span></div>
+          </div>
+        </div>
+        <div class="about-grid__media">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Chef emplatando un plato" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="about-grid about-grid--reverse reveal">
+        <div class="about-grid__text">
+          <span class="eyebrow">Nuestro proyecto</span>
+          <h2>Un restaurante con raíces y modernidad</h2>
+          <p>Se trata de un proyecto liderado por un equipo con experiencia, que presenta una propuesta gastronómica de alta calidad, con una carta corta y prometedora que invita a volver.</p>
+          <p>Fuera de carta podrán encontrarse platos con productos de temporada que dependerán del mercado, manteniendo siempre el espíritu de la casa.</p>
+          <a href="#gastronomia" class="btn">Conocer la propuesta</a>
+        </div>
+        <div class="about-grid__media">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80" alt="Mesa elegantemente preparada" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GASTRONOMÍA ========== -->
+  <section class="section" id="gastronomia">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Nuestra gastronomía</span>
+        <h2>Disfruta GastroLocal</h2>
+        <p>¿Tienes hambre? Platos preparados con cariño, técnica y humildad, con productos de temporada.</p>
+      </div>
+
+      <div class="gastro-tabs reveal">
+        <button class="gastro-tab is-active" data-target="panel-entrantes">Entrantes</button>
+        <button class="gastro-tab" data-target="panel-principales">Principales</button>
+        <button class="gastro-tab" data-target="panel-especialidades">Especialidades</button>
+        <button class="gastro-tab" data-target="panel-postres">Postres</button>
+        <button class="gastro-tab" data-target="panel-bebidas">Bebidas</button>
+      </div>
+
+      <div id="panel-entrantes" class="gastro-panel">
+        <div class="dish-grid stagger">
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80" alt="Burrata con espinacas" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Burrata con espinacas</h4>
+              <p class="dish-card__desc">Burrata cremosa sobre cama de espinacas frescas y aceite de oliva virgen.</p>
+              <span class="dish-card__price">13€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=600&q=80" alt="Focaccia de berenjena" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Focaccia de berenjena</h4>
+              <p class="dish-card__desc">Focaccia casera con berenjena asada y salchicha de Bra.</p>
+              <span class="dish-card__price">15€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=600&q=80" alt="Caponata" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Caponata</h4>
+              <p class="dish-card__desc">Verduras de temporada confitadas con toque agridulce.</p>
+              <span class="dish-card__price">13€</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="panel-principales" class="gastro-panel" hidden>
+        <div class="dish-grid stagger">
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="Pasta con setas" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Pasta con setas</h4>
+              <p class="dish-card__desc">Pasta larga con setas de temporada y aceite aromatizado.</p>
+              <span class="dish-card__price">15€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" alt="Risotto" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Risotto</h4>
+              <p class="dish-card__desc">Arroz cremoso con caldo reducido y queso curado.</p>
+              <span class="dish-card__price">15€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Escalope parmigiana" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Escalope parmigiana</h4>
+              <p class="dish-card__desc">Escalope de ternera con tomate, mozzarella y albahaca.</p>
+              <span class="dish-card__price">19€</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="panel-especialidades" class="gastro-panel" hidden>
+        <div class="dish-grid stagger">
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=600&q=80" alt="Porchetta" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Porchetta</h4>
+              <p class="dish-card__desc">Cerdo asado lentamente con hierbas aromáticas.</p>
+              <span class="dish-card__price">15€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80" alt="Trippa" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Trippa</h4>
+              <p class="dish-card__desc">Casquería típica elaborada con tomate y especias.</p>
+              <span class="dish-card__price">14€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Vitello tonnato" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Vitello tonnato</h4>
+              <p class="dish-card__desc">Ternera fina con salsa de atún y alcaparras.</p>
+              <span class="dish-card__price">17€</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="panel-postres" class="gastro-panel" hidden>
+        <div class="dish-grid stagger">
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Tiramisú" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Tiramisú</h4>
+              <p class="dish-card__desc">Postre clásico con mascarpone y café.</p>
+              <span class="dish-card__price">6€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Tarta de chocolate" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Cioccolato</h4>
+              <p class="dish-card__desc">Tarta de chocolate intenso y textura cremosa.</p>
+              <span class="dish-card__price">6€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80" alt="Postre artesanal" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Dolce della casa</h4>
+              <p class="dish-card__desc">Postre del día elaborado por nuestro equipo.</p>
+              <span class="dish-card__price">7€</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="panel-bebidas" class="gastro-panel" hidden>
+        <div class="dish-grid stagger">
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="Vino tinto" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Carta de vinos</h4>
+              <p class="dish-card__desc">Selección de referencias, con protagonismo de vinos italianos.</p>
+              <span class="dish-card__price">desde 18€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80" alt="Cóctel aperol" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Aperitivos y cócteles</h4>
+              <p class="dish-card__desc">Aperol, spritz y cócteles de autor.</p>
+              <span class="dish-card__price">desde 8€</span>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-card__img"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80" alt="Café" loading="lazy" /></div>
+            <div class="dish-card__body">
+              <h4 class="dish-card__name">Café y digestivos</h4>
+              <p class="dish-card__desc">Café espresso y selección de digestivos.</p>
+              <span class="dish-card__price">desde 2.5€</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== UBICACIÓN ========== -->
+  <section class="section section--soft" id="ubicacion">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Ubicación</span>
+        <h2>En una zona estratégica</h2>
+        <p>GastroLocal se encuentra en una ubicación cómoda y bien conectada. (Dirección pendiente de completar.)</p>
+      </div>
+      <div class="location-grid stagger">
+        <article class="location-card">
+          <div class="location-card__img"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80" alt="Aeropuerto" loading="lazy" /></div>
+          <div class="location-card__body">
+            <h4 class="location-card__title">Aeropuerto</h4>
+            <p class="location-card__text">A pocos minutos en coche. Ideal para viajeros.</p>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-card__img"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80" alt="Centro de convenciones" loading="lazy" /></div>
+          <div class="location-card__body">
+            <h4 class="location-card__title">Centro de convenciones</h4>
+            <p class="location-card__text">Muy cerca de la feria y el centro de negocios.</p>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-card__img"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" alt="Parque urbano" loading="lazy" /></div>
+          <div class="location-card__body">
+            <h4 class="location-card__title">Parque urbano</h4>
+            <p class="location-card__text">A poca distancia de una de las mayores zonas verdes.</p>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-card__img"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Zona verde" loading="lazy" /></div>
+          <div class="location-card__body">
+            <h4 class="location-card__title">Zona verde</h4>
+            <p class="location-card__text">Entorno natural para disfrutar antes o después.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="map-box reveal">
+        <p style="margin-bottom:16px;"><strong>Mapa de Google Maps</strong> — espacio preparado para incorporar la ubicación real.</p>
+        <iframe src="https://www.google.com/maps?q=Madrid&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIOS ========== -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Opiniones</span>
+        <h2>Lo que dicen nuestros clientes</h2>
+        <p>Contenido de demostración. Sustituir por opiniones reales.</p>
+      </div>
+      <div class="testimonials stagger">
+        <article class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">“Un restaurante excelente. Trato cercano y cocina muy cuidada. Volveré sin duda.”</p>
+          <div class="testimonial__author">
+            <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Cliente" loading="lazy" />
+            <div>
+              <div class="testimonial__name">María G.</div>
+              <div class="testimonial__meta">Cliente habitual · Demo</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">“Acierto pleno. Atención esmerada y platos con mucho sabor. Repetiremos.”</p>
+          <div class="testimonial__author">
+            <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Cliente" loading="lazy" />
+            <div>
+              <div class="testimonial__name">Raúl M.</div>
+              <div class="testimonial__meta">Visitante · Demo</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial">
+          <div class="testimonial__stars">★★★★★</div>
+          <p class="testimonial__text">“Local moderno y agradable, fantástico trato. Carta corta y prometedora.”</p>
+          <div class="testimonial__author">
+            <img class="testimonial__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Cliente" loading="lazy" />
+            <div>
+              <div class="testimonial__name">Jorge P.</div>
+              <div class="testimonial__meta">Foodie · Demo</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA RESERVA ========== -->
+  <div class="cta-banner" id="reservas">
+    <div class="container reveal">
+      <h2>¡Reserva tu mesa ahora!</h2>
+      <p>Comparte con nosotros un momento especial. En un ambiente distendido, con platos únicos y un equipo que te hará sentir como en casa.</p>
+      <a href="#contacto" class="btn btn--lg btn--ghost">Reservar mesa</a>
+      <p style="margin-top:18px;font-size:13px;opacity:0.8;">(Sistema de reservas externo pendiente de integrar.)</p>
+    </div>
+  </div>
+
+  <!-- ========== GALERÍA ========== -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Galería</span>
+        <h2>Galería de fotos</h2>
+        <p>Todos nuestros platos son cuidadosamente elaborados. Nuevas propuestas cada semana.</p>
+      </div>
+      <div class="gallery-grid stagger">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Plato" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="Pasta" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Chef" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="Vino" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80" alt="Mesa" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80" alt="Carne" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Postre" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Sala" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VENTE A DISFRUTAR ========== -->
+  <section class="section section--soft">
+    <div class="container" style="text-align:center;max-width:760px;">
+      <div class="reveal">
+        <span class="eyebrow">Experiencia</span>
+        <h2>¡Vente a disfrutar!</h2>
+        <p>Comparte con nosotros un momento especial. En un ambiente distendido, en el que podrás probar platos únicos, vinos variados y deliciosos cócteles. Con un equipo excelente que te hará sentir como en casa. ¿Te animas?</p>
+        <a href="#reservas" class="btn btn--lg">Reservar mesa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CARTA ========== -->
+  <section class="section" id="carta">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Carta</span>
+        <h2>Nuestra carta</h2>
+        <p>En nuestra casa podrás disfrutar de una cuidada carta. Precios orientativos (demo).</p>
+      </div>
+      <div class="menu-list reveal">
+        <div class="menu-category">
+          <h3>Entrantes</h3>
+          <div class="menu-item"><div><div class="menu-item__name">Pane</div><div class="menu-item__desc">Pan de la casa.</div></div><span class="menu-item__price">3€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Burrata / Espinacas</div><div class="menu-item__desc">Burrata con espinacas frescas.</div></div><span class="menu-item__price">13€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Affettati / Embutidos</div><div class="menu-item__desc">Selección de embutidos.</div></div><span class="menu-item__price">18€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Caponata</div><div class="menu-item__desc">Verduras confitadas.</div></div><span class="menu-item__price">13€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Vitello tonnato</div><div class="menu-item__desc">Ternera con salsa de atún.</div></div><span class="menu-item__price">17€</span></div>
+        </div>
+        <div class="menu-category">
+          <h3>Principales</h3>
+          <div class="menu-item"><div><div class="menu-item__name">Pasta</div><div class="menu-item__desc">Pasta del día.</div></div><span class="menu-item__price">15€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Focaccia / Berenjena / Salchicha di Bra</div><div class="menu-item__desc">Focaccia casera.</div></div><span class="menu-item__price">15€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Risotto</div><div class="menu-item__desc">Arroz cremoso.</div></div><span class="menu-item__price">15€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Trippa</div><div class="menu-item__desc">Casquería típica.</div></div><span class="menu-item__price">14€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Porchetta</div><div class="menu-item__desc">Cerdo asado.</div></div><span class="menu-item__price">15€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Escalope parmigiana</div><div class="menu-item__desc">Escalope con tomate y mozzarella.</div></div><span class="menu-item__price">19€</span></div>
+        </div>
+        <div class="menu-category">
+          <h3>Acompañamientos</h3>
+          <div class="menu-item"><div><div class="menu-item__name">Patate arrosto</div><div class="menu-item__desc">Patatas asadas.</div></div><span class="menu-item__price">5€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Insalate</div><div class="menu-item__desc">Ensalada fresca.</div></div><span class="menu-item__price">5€</span></div>
+        </div>
+        <div class="menu-category">
+          <h3>Postres</h3>
+          <div class="menu-item"><div><div class="menu-item__name">Tiramisú</div><div class="menu-item__desc">Postre clásico.</div></div><span class="menu-item__price">6€</span></div>
+          <div class="menu-item"><div><div class="menu-item__name">Cioccolato</div><div class="menu-item__desc">Tarta de chocolate.</div></div><span class="menu-item__price">6€</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>¿Encontraste respuesta a tus dudas?</h2>
+        <p>Si no es así, no dudes en ponerte en contacto con nosotros.</p>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <button class="faq-item__q">¿Cuánto se tarda hasta el restaurante? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-item__a"><p>Nuestro restaurante está en una zona bien conectada. El tiempo aproximado dependerá de tu punto de origen; te recomendamos consultar el mapa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q">¿Dónde puedo especificar intolerancias o alergias? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-item__a"><p>En el proceso de reserva tienes la opción de avisarnos para adaptar el menú a tus necesidades.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q">¿Cómo realizo una reserva? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-item__a"><p>Puedes hacerla a través de la web o contactando directamente con el restaurante.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q">¿Puedo hacer una reserva para grupos? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-item__a"><p>Sí. Las mesas de más de 8 comensales necesitan confirmación previa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q">¿Cuáles son los horarios de apertura? <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-item__a"><p>Mar–Dom: 13:00–16:00 · Mié–Sáb: 20:30–23:00. Horarios editables.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACTO ========== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Contacto</span>
+        <h2>Contacto</h2>
+        <p>Encantados de poder atenderte. Contáctanos si tienes cualquier duda.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Datos de contacto (demo)</h3>
+          <div class="contact-info__item"><i class="fa-solid fa-phone"></i><div><strong>Teléfono</strong>+34 000 000 000 (pendiente)</div></div>
+          <div class="contact-info__item"><i class="fa-regular fa-envelope"></i><div><strong>Correo</strong>info@gastrolocal.example (pendiente)</div></div>
+          <div class="contact-info__item"><i class="fa-regular fa-clock"></i><div><strong>Horario</strong>Mar–Dom: 13:00–16:00 · Mié–Sáb: 20:30–23:00</div></div>
+          <div class="contact-info__item"><i class="fa-solid fa-location-dot"></i><div><strong>Dirección</strong>Dirección pendiente de completar</div></div>
+          <div class="top-bar__social" style="margin-top:20px;">
+            <a href="#" aria-label="TripAdvisor" style="background:#000;color:#d1d1d1;"><i class="fa-brands fa-tripadvisor"></i></a>
+            <a href="#" aria-label="Facebook" style="background:#000;color:#d1d1d1;"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram" style="background:#000;color:#d1d1d1;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X" style="background:#000;color:#d1d1d1;"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" onsubmit="event.preventDefault(); alert('Formulario de demostración');">
+          <input type="text" placeholder="Nombre" required />
+          <input type="email" placeholder="Correo electrónico" required />
+          <input type="tel" placeholder="Teléfono" />
+          <textarea placeholder="Mensaje"></textarea>
+          <button type="submit" class="btn btn--lg">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="brand"><span class="brand__logo" style="font-size:28px;">GastroLocal</span></a>
+          <p style="margin-top:12px;">Restaurante gastronómico moderno, acogedor y con personalidad.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#gastronomia">Gastronomía</a>
+          <a href="#ubicacion">Ubicación</a>
+          <a href="#galeria">Galería</a>
+        </div>
+        <div>
+          <h4>Más</h4>
+          <a href="#carta">Carta</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+          <a href="#reservas">Reservas</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Aviso legal</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 GastroLocal. Todos los derechos reservados.</span>
+        <span>Contenido de demostración. Dirección, teléfono y correo pendientes de completar.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
