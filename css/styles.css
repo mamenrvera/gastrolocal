@@ -50,8 +50,8 @@
 
 /* ---------- Reset ---------- */
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-x: hidden; }
-body { overflow-x: hidden; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-x: hidden; touch-action: manipulation; -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; touch-action: manipulation; }
 body {
   margin: 0;
   font-family: var(--font-body);
