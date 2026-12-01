@@ -10,6 +10,7 @@
 
   /* ---------- Mobile menu ---------- */
   const menuToggle = $("#menuToggle");
+  const menuToggleFloat = $("#menuToggleFloat");
   const mobileMenu = $("#mobileMenu");
   const mobileOverlay = $("#mobileOverlay");
   const mobileClose = $("#mobileClose");
@@ -25,6 +26,7 @@
     document.body.style.overflow = "";
   }
   if (menuToggle) menuToggle.addEventListener("click", openMenu);
+  if (menuToggleFloat) menuToggleFloat.addEventListener("click", openMenu);
   if (mobileClose) mobileClose.addEventListener("click", closeMenu);
   if (mobileOverlay) mobileOverlay.addEventListener("click", closeMenu);
   $$("#mobileMenu a").forEach((a) => a.addEventListener("click", closeMenu));

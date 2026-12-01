@@ -50,7 +50,8 @@
 
 /* ---------- Reset ---------- */
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; overflow-x: hidden; }
+body { overflow-x: hidden; }
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -759,6 +760,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   .hero__title { font-size: 52px; }
   .main-nav { display: none; }
   .header-phone { display: none; }
+  .header-cta { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .header-cta .btn { font-size: 12px; padding: 8px 12px; white-space: nowrap; }
+  .brand__logo { font-size: 24px; }
+  .floating-header .brand__logo { font-size: 20px; }
   .menu-toggle { display: flex; }
   .site-header { height: 100px; }
   .dish-grid { grid-template-columns: repeat(2,1fr); }
@@ -768,6 +773,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .about-grid { grid-template-columns: 1fr; gap: 30px; }
   .contact-grid { grid-template-columns: 1fr; }
+  .about-grid__media img { height: 280px; }
 }
 @media (max-width: 778px) {
   :root { --pad-x: 20px; --section-py: 60px; }
